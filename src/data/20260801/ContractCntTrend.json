@@ -1,0 +1,60 @@
+{
+    "result": {
+        "epoch": 6242664,
+        "block_time": 1785586320,
+        "items": [
+            {
+                "block_time": 1756569600,
+                "contract_counts": 23
+            },
+            {
+                "block_time": 1759161600,
+                "contract_counts": 54
+            },
+            {
+                "block_time": 1761753600,
+                "contract_counts": 40
+            },
+            {
+                "block_time": 1764345600,
+                "contract_counts": 63
+            },
+            {
+                "block_time": 1766937600,
+                "contract_counts": 16
+            },
+            {
+                "block_time": 1769529600,
+                "contract_counts": 56
+            },
+            {
+                "block_time": 1772121600,
+                "contract_counts": 35
+            },
+            {
+                "block_time": 1774713600,
+                "contract_counts": 19
+            },
+            {
+                "block_time": 1777305600,
+                "contract_counts": 23
+            },
+            {
+                "block_time": 1779897600,
+                "contract_counts": 24
+            },
+            {
+                "block_time": 1782489600,
+                "contract_counts": 33
+            },
+            {
+                "block_time": 1785081600,
+                "contract_counts": 37
+            },
+            {
+                "block_time": 1785513600,
+                "contract_counts": 5
+            }
+        ]
+    }
+}

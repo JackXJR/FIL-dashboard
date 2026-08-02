@@ -1,0 +1,64 @@
+{
+    "result": {
+        "epoch": 6242664,
+        "block_time": 1785586320,
+        "items": [
+            {
+                "block_time": 1753977600,
+                "contract_total_balance": "7511384364450015429904672"
+            },
+            {
+                "block_time": 1756569600,
+                "contract_total_balance": "6287712336783021803660275"
+            },
+            {
+                "block_time": 1759161600,
+                "contract_total_balance": "6026434894523012393083403"
+            },
+            {
+                "block_time": 1761753600,
+                "contract_total_balance": "9759155363062251712710531"
+            },
+            {
+                "block_time": 1764345600,
+                "contract_total_balance": "9589019855731201682623777"
+            },
+            {
+                "block_time": 1766937600,
+                "contract_total_balance": "9054370811273185822933774"
+            },
+            {
+                "block_time": 1769529600,
+                "contract_total_balance": "9872695968853118248437269"
+            },
+            {
+                "block_time": 1772121600,
+                "contract_total_balance": "13943035149110229411443383"
+            },
+            {
+                "block_time": 1774713600,
+                "contract_total_balance": "14919552258234666891987862"
+            },
+            {
+                "block_time": 1777305600,
+                "contract_total_balance": "15936373943168710075973054"
+            },
+            {
+                "block_time": 1779897600,
+                "contract_total_balance": "16196039055704118119337082"
+            },
+            {
+                "block_time": 1782489600,
+                "contract_total_balance": "16404690749701570958555890"
+            },
+            {
+                "block_time": 1785081600,
+                "contract_total_balance": "18513729841426326744407310"
+            },
+            {
+                "block_time": 1785513600,
+                "contract_total_balance": "20422174257041753653107619"
+            }
+        ]
+    }
+}

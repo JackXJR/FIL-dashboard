@@ -1,0 +1,21 @@
+{
+    "result": {
+        "locked": 364195543.66444343,
+        "changed_amount": 64494710.71022638,
+        "vol": 1413075655.3339922,
+        "txs_rate": 0,
+        "circulating_rate": 44.92350559824103,
+        "burn": 42831607.738059565,
+        "locked_rate": 18.20977718322217,
+        "max_supply": 2000000000,
+        "burn_rate": 2.14158038690298,
+        "circulating": 648695455.7831296,
+        "changed_vol": 46565183.64119999,
+        "change_rate": 0.07178281152745976,
+        "circulating_amount": 898470111.9648207,
+        "price": 0.7220000388933684,
+        "price_change_rate": 0.70430068,
+        "rank": 58,
+        "rmb_price": 4.8446202609745015
+    }
+}
