@@ -1,5 +1,5 @@
 import { NavLink, useLocation } from "react-router-dom";
-import { LayoutDashboard, Activity, Boxes, Coins, Zap, DollarSign, Code2, FileCode2, ArrowLeftRight, Flame, Scale } from "lucide-react";
+import { LayoutDashboard, Activity, Boxes, Coins, Zap, DollarSign, Code2, FileCode2, ArrowLeftRight, Flame, Scale, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 interface NavItem {
@@ -8,6 +8,11 @@ interface NavItem {
   sub: string;
   icon: React.ComponentType<{ className?: string }>;
   online: boolean;
+}
+
+interface SidebarProps {
+  isOpen?: boolean;
+  onClose?: () => void;
 }
 
 const navItems: NavItem[] = [
@@ -24,11 +29,26 @@ const navItems: NavItem[] = [
   { to: "/pledge", label: "质押量", sub: "Pledge", icon: Coins, online: false },
 ];
 
-export default function Sidebar() {
+export default function Sidebar({ isOpen = false, onClose }: SidebarProps) {
   const location = useLocation();
 
   return (
-    <aside className="hidden lg:flex w-[248px] shrink-0 flex-col border-r border-ink-700/70 bg-ink-900/40 backdrop-blur-md">
+    <>
+      {/* 遮罩层 - 仅移动端显示 */}
+      {isOpen && onClose && (
+        <div
+          className="fixed inset-0 z-30 bg-black/40 backdrop-blur-sm lg:hidden"
+          onClick={onClose}
+        />
+      )}
+
+      {/* 侧边栏主体 */}
+      <aside
+        className={cn(
+          "fixed inset-y-0 left-0 z-40 flex w-[280px] shrink-0 flex-col border-r border-ink-700/70 bg-ink-900/95 backdrop-blur-md transition-transform duration-300 ease-in-out lg:static lg:flex lg:w-[248px] lg:bg-ink-900/40 lg:translate-x-0",
+          isOpen ? "translate-x-0" : "-translate-x-full lg:translate-x-0",
+        )}
+      >
       {/* Logo */}
       <div className="flex items-center gap-3 px-6 py-7">
         <div className="relative flex h-9 w-9 items-center justify-center">
@@ -36,7 +56,7 @@ export default function Sidebar() {
           <span className="absolute inset-0 rounded-md border border-cyan/40 animate-pulse-ring" />
           <span className="font-display text-lg font-semibold text-cyan text-glow-cyan">F</span>
         </div>
-        <div className="leading-tight">
+        <div className="leading-tight flex-1">
           <div className="font-display text-[15px] font-semibold tracking-wide text-mist-50">
             FIL 链上洞察
           </div>
@@ -44,6 +64,16 @@ export default function Sidebar() {
             On-Chain Terminal
           </div>
         </div>
+        {/* 移动端关闭按钮 */}
+        {onClose && (
+          <button
+            onClick={onClose}
+            className="lg:hidden rounded-md p-1.5 text-mist-400 hover:bg-ink-800 hover:text-mist-50 transition-colors"
+            aria-label="关闭菜单"
+          >
+            <X className="h-5 w-5" />
+          </button>
+        )}
       </div>
 
       {/* 导航 */}
@@ -68,6 +98,7 @@ export default function Sidebar() {
                   )}
                   onClick={(e) => {
                     if (!item.online) e.preventDefault();
+                    else if (onClose) onClose();
                   }}
                 >
                   <Icon className={cn("h-4 w-4 shrink-0", active && "text-cyan")} />
@@ -109,5 +140,6 @@ export default function Sidebar() {
         </div>
       </div>
     </aside>
+    </>
   );
 }
